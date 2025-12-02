@@ -1,43 +1,218 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <link rel="icon" href="%PUBLIC_URL%/favicon.ico" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#000000" />
-    <meta
-      name="description"
-      content="Web site created using create-react-app"
-    />
-    <link rel="apple-touch-icon" href="%PUBLIC_URL%/logo192.png" />
-    <!--
-      manifest.json provides metadata used when your web app is installed on a
-      user's mobile device or desktop. See https://developers.google.com/web/fundamentals/web-app-manifest/
-    -->
-    <link rel="manifest" href="%PUBLIC_URL%/manifest.json" />
-    <!--
-      Notice the use of %PUBLIC_URL% in the tags above.
-      It will be replaced with the URL of the `public` folder during the build.
-      Only files inside the `public` folder can be referenced from the HTML.
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="stylee.css">
+    <script src="https://kit.fontawesome.com/2193d055c9.js" crossorigin="anonymous"></script>
+</head>
+<body>
 
-      Unlike "/favicon.ico" or "favicon.ico", "%PUBLIC_URL%/favicon.ico" will
-      work correctly both with client-side routing and a non-root public URL.
-      Learn how to configure a non-root public URL by running `npm run build`.
-    -->
-    <title>React App</title>
-  </head>
-  <body>
-    <noscript>You need to enable JavaScript to run this app.</noscript>
-    <div id="root"></div>
-    <!--
-      This HTML file is a template.
-      If you open it directly in the browser, you will see an empty page.
+    <header>
+        <nav id="navbar">
+            <div class="logo">Isabella<span>MarchantM</span></div>
+        <ul class="nav-links">
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#sobre">Sobre</a></li>
+            <li><a href="#proyectos">Proyectos</a></li>
+            <li><a href="#experiencia">Experiencia</a></li>
+        </ul>
+        </nav>
+    </header>
+    <main>
+        <section id="Inicio" class="hero">
+            <div class="hero-content">
+            <div class="hero-text">
+            <h1>Isabella Marchant M</h1>
+            <h2>Estudiante de Diseño Gráfico</h2>
+            <p>Diseñadora Grafica con especialidad en multimedia</p> 
+           <div class="social-links">
+            <a href="https://github.com/isabellamarchant-lang" target="_blank"><i class ="fab fa-github"></i></a>
+            <a href="#" target="_blank"><i class ="fab fa-instagram"></i></a>
+            <a href="#" target="_blank"><i class ="fab fa-facebook"></i></a>
+           </div>
+           <a href="#contacto" class="btn">Contáctame</a>
+            </div>
+            <div class="hero-image">
+                <img src="sdf.png" alt="profile image">
+            </div>
+        </section>
+        <section id="experiencia" class="experiencia">
+<h2 class="section-tittle">Experiencia</h2>
+<div class="timeline">
+  <div class="timeline-item">
+    <div class="timeline-content">
+      <span class="date">2023-Actuallidad</span>
+      <h3>Ilustradora</h3>
+      <h4>Diseñadora</h4>
+      <p>Diseñadora grafica con conocimiento en programas como Ilustrator, Photoshop, Afeter effects, processing, clipStudio e InDesign, y conocimiento basico de lenguaje como Html, Css y JavaScript</p>
+      <ul class="skills">
+        <li>HTML:5</li>
+        <li>Css</li>
+        <li>JavaScript</li>
+      </ul>
+    </div>
+  </div>
+</div>
+        </section>
+        <section id="experiencia" class="experiencia">
+<h2 class="section-tittle">Experiencia</h2>
+<div class="timeline">
+  <div class="timeline-item">
+    <div class="timeline-content">
+      <span class="date">2023-Actualidad</span>
+      <h3>Ilustradora</h3>
+      <h4>Diseñadora</h4>
+      <p>Ilustradora que integra sus ilustraciones en diversos proyectos, adaptando su estilo a cada necesidad.</p>
+      <ul class="skills">
+        <li>ClipStudio</li>
+        <li>Photoshop</li>
+        <li>Ilustrator</li>
+      </ul>
+    </div>
+  </div>
+</div>
+        </section>
+        <section id="proyectos" class="projects">
+          <h2 class="section-tittle">Proyectos</h2>   
+                <div class="project-container">
+                    <div class="project-card">
+                      <div class="project-img">
+                        <img src="Proyecto 1.png" alt="Proyecto 1">
+                      </div>
+                    <div class="project-info">
+                    <h3>Trabajo hecho en primer año</h3>
+                    <p>Este es un sticker realizado con Illustrator. Lo diseñé a partir de una ilustración propia y trabajé cada detalle utilizando herramientas vectoriales para lograr un resultado limpio y adaptable a diferentes tamaños.</p>
+                   <div class="project-links">
+                    <a href="https://acrobat.adobe.com/id/urn:aaid:sc:va6c2:e91c5866-03bb-4440-8d20-45bd32e7fcef" target="_blank"><i class="fas fa-link"></i>Demo</a>
+                   </div>
+                  </div>
+                </div>        
+        </section>
+        <section id="proyectos" class="projects">
+                    <div class="project-card">
+                      <div class="project-img">
+                        <img src="Proyecto2.png" alt="Proyecto 2"></div>
+                        <div class="project-info">
+                          <h3>Trabajo hecho en primer año</h3>
+                          <p>Este es un afiche que debíamos realizar escogiendo una frase de una canción. A partir de esa frase, desarrollé la composición visual y el estilo gráfico para transmitir el mensaje de manera clara y atractiva.</p>
+                        <div class="project-links">
+                          <a href="https://acrobat.adobe.com/id/urn:aaid:sc:VA6C2:7efd6896-8147-4d3b-b600-0b8fa26cb087" target="_blank"><i class="fas fa-link"></i>Link</a>
+                        </div>
+                        
+                    </div>
+                </div>
+        </section>
+        <section id="proyectos" class="projects">
+                    <div class="project-card">
+                      <div class="project-img">
+                        <img src="Proyecto 3.jpg" alt="Proyecto 3"></div>
+                        <div class="project-info">
+                          <h3>Trabajo hecho en primer año</h3>
+                          <p>Este trabajo trata sobre la flora y fauna chilena. Elegí representar la pulga de mar y el cebollín púrpura. La actividad consistía en transformar las imágenes originales en vectores y luego deformarlas de diferentes maneras para explorar variaciones visuales y formas de interpretación gráfica.</p>
+                       <div class="project-links">
+                        <a href="https://drive.google.com/file/d/1vkmD_A4cVceJ6PUZ1reo8djBOGNC7JYV/view" target="_blank"><i class="fas fa-link"></i>Link</a>
+                       </div>
+                        </div>
+                    </div>
+                </div>
+        </section>
+        <section id="proyectos" class="projects">
+                    <div class="project-card">
+                        <img src="dfgdf.png" alt="Proyecto 4">
+                        <div class="project-info">
+                          <h3>Trabajo hecho en primer año</h3>
+                          <p>En este trabajo debíamos diseñar una portada de revista. Para ello desarrollé la composición, seleccioné la tipografía, organicé los elementos gráficos y ajusté el estilo visual para que transmitiera correctamente la identidad de la revista.</p>
+                        </div>
+                    </div>
+                </div>
+        </section>
+        <section id="proyectos" class="projects">
+          <h2 class="section-tittle">Proyectos</h2>   
+                <div class="timeline-container">
+                    <div class="project-card">
+                        <img src="sdff.png" alt="Proyecto 5">
+                        <div class="project-info">
+                          <h3>Trabajo hecho en segundo año</h3>
+                          <p>En este trabajo debíamos crear una revista completa con tres temáticas, enfocándonos en la tipografía y asegurando que todas las secciones se complementaran entre sí. Yo me dediqué a diagramar la información, organizando los contenidos de manera clara y visualmente atractiva para que la revista fuera fácil de leer y coherente en su diseño.</p>
+                        </div>
+                    </div>
+                </div>        
+        </section>
+        <section id="proyectos" class="projects">
+                    <div class="project-card">
+                        <img src="fgh.png" alt="Proyecto 6">
+                    </div>
+                </div>
+        </section>
+        <section id="proyectos" class="projects">
+          <h2 class="section-tittle">Proyectos</h2>   
+                <div class="timeline-container">
+                    <div class="project-card">
+                        <img src="sss.png" alt="Proyecto 7">
+                        <div class="project-info">
+                          <h3>Trabajo hecho en tercer año</h3>
+                          <p>En este trabajo debíamos crear afiches. Yo realicé este diseño, aplicando técnicas de ilustración y composición visual para transmitir el mensaje de manera clara y atractiva.</p>
+                        </div>
+                        </div>
+                        </div>
+                    </div>
+                </div>        
+        </section>
+        <section id="proyectos" class="projects">
+                    <div class="project-card">
+                        <img src="Ilustración3.jpg.png" alt="Proyecto 6">
+                        <div class="project-info">
+                          <h3>Trabajo hecho en tercer año</h3>
+                          <p>En este trabajo debíamos crear un personaje para animar. Me enfoqué en diseñar su apariencia y características</p>
+                        </div>
+                    </div>
+                </div>
+        </section>
+        <section id="proyectos" class="projects">
+                    <div class="project-card">
+                        <img src="fs.png" alt="Proyecto 6">
+                        <div class="project-info">
+                          <h3>Trabajo hecho en tercer año</h3>
+                          <p>En este trabajo debíamos crear un reproductor musical utilizando como base un código que nos entregó el profesor. Me encargué de adaptarlo, personalizarlo y agregar elementos visuales para que fuera interactivo y fácil de usar.</p>
+                        </div>
+                    </div>
+                </div>
+        </section>
+        <section id="proyectos" class="projects">
+                    <div class="project-card">
+                      <div class="project-img">
+                        <video src="Video de Isa.mp4" alt="Proyecto 7"></video>
+                          <div class="project-info">
+                            <h3>Trabajo hecho en tercer año</h3>
+                            <p>En este trabajo debíamos crear la propaganda de un festival musical. Lo realicé junto con una compañera, encargándonos de diseñar los elementos gráficos, combinar colores, tipografías e imágenes para transmitir la identidad y el ambiente del evento.</p>
+                          <div class="project-links">
+                            <a href="https://drive.google.com/drive/u/1/folders/1W5KOos3hrpBf07t5XL03DJ9oWdpQqvsa" target="__blank"><i class="fas fa-link"></i></a>
+                          </div>
 
-      You can add webfonts, meta tags, or analytics to this file.
-      The build step will place the bundled scripts into the <body> tag.
+                          </div>
+                          </div>
+                    </div>
+                </div>
+        </section>
+<section id="sobre" class="Sobre mi">
+          <h2 class="section-tittle">Sobre mi</h2>   
+                <div class="timeline-container">
+                    <p>Soy una estudiante de diseño gráfico y mi mayor fortaleza es la ilustración. Me destaco por crear composiciones visuales expresivas, detalladas y coherentes con el mensaje que se desea transmitir. Disfruto especialmente desarrollar personajes, escenas y conceptos visuales que conectan de manera directa con el público. Además, me esfuerzo constantemente por mejorar mi técnica y explorar nuevos estilos para ampliar mis capacidades creativas.</p>
 
-      To begin the development, run `npm start` or `yarn start`.
-      To create a production bundle, use `npm run build` or `yarn build`.
-    -->
-  </body>
+                </div>        
+        </section>
+    </main>
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2025 Isabella Marchant M. - Todos los derechos reservados </p>
+        <div class="social-links">
+            <a href="https://github.com/isabellamarchant-lang" target="_blank"><i class ="fab fa-github"></i></a>
+            <a href="#" target="_blank"><i class ="fab fa-instagram"></i></a>
+            <a href="#" target="_blank"><i class ="fab fa-facebook"></i></a>
+        </div>
+        </div>
+    </footer>
+</body>
 </html>
